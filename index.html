@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SimpleEditor</title>
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body class="dark">
+  <div id="toolbar">
+    <div id="toolbar-left">
+      <button id="btn-open" title="Öppna fil (Ctrl+O)">Öppna</button>
+      <button id="btn-save" title="Spara (Ctrl+S)">Spara</button>
+      <button id="btn-save-as" title="Spara som (Ctrl+Shift+S)">Spara som</button>
+    </div>
+    <div id="toolbar-center">
+      <span id="filename">Namnlös</span>
+    </div>
+    <div id="toolbar-right">
+      <button id="btn-theme" title="Växla tema">☀ Ljust tema</button>
+    </div>
+  </div>
+  <div id="main">
+    <div id="editor-pane">
+      <div id="editor"></div>
+    </div>
+    <div id="divider"></div>
+    <div id="preview-pane">
+      <div id="preview-toolbar">
+        <span id="preview-label">Förhandsvisning</span>
+        <button id="btn-reload-preview" title="Uppdatera förhandsvisning">↺</button>
+      </div>
+      <iframe id="preview" sandbox="allow-scripts allow-same-origin"></iframe>
+    </div>
+  </div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
